@@ -638,7 +638,8 @@
       if (!startTime) startTime = timestamp;
       var elapsed = timestamp - startTime;
       var progress = Math.min(elapsed / duration, 1);
-      window.scrollTo(0, startY + diff * ease(progress));
+      // 'instant' so the CSS smooth scroll doesn't fight this animation and stall it
+      window.scrollTo({ top: startY + diff * ease(progress), behavior: 'instant' });
       if (elapsed < duration) requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
