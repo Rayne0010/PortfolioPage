@@ -44,7 +44,7 @@
 
   /* ── Navigation ─────────────────────────────────────────────────────── */
   nav{position:fixed;top:0;left:0;right:0;z-index:1100;display:flex;justify-content:space-between;align-items:center;padding:20px 48px}
-  nav::before,nav::after{content:'';position:absolute;top:0;left:0;right:0;height:225%;pointer-events:none;z-index:-1}
+  nav::before,nav::after{content:'';position:absolute;top:0;left:0;right:0;height:225%;pointer-events:none;z-index:-1;opacity:var(--nav-fade,1)}
   nav::before{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 30%,rgba(0,0,0,.85) 45%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.25) 75%,rgba(0,0,0,.07) 88%,transparent 100%);mask-image:linear-gradient(to bottom,#000 0%,#000 30%,rgba(0,0,0,.85) 45%,rgba(0,0,0,.55) 60%,rgba(0,0,0,.25) 75%,rgba(0,0,0,.07) 88%,transparent 100%)}
   nav::after{background:linear-gradient(to bottom,rgba(8,8,16,.96) 0%,rgba(8,8,16,.93) 20%,rgba(8,8,16,.83) 35%,rgba(8,8,16,.64) 50%,rgba(8,8,16,.4) 65%,rgba(8,8,16,.2) 78%,rgba(8,8,16,.07) 89%,rgba(8,8,16,0) 100%)}
   .nav-logo{font-size:13px;font-weight:700;color:var(--magenta);letter-spacing:.1em;text-transform:uppercase}
@@ -369,70 +369,79 @@
       <div class="featured-badge"><span class="featured-dot"></span>Current Project</div>
       <div class="project-lang">Python &mdash; Personal</div>
       <div class="project-title">MyServiceHub Course Planner</div>
-      <p class="project-desc">Model Context Protocol server that lets an AI assistant look up TMU course sections, check open seats, and build conflict-free schedules. Built with AI coding tools and backed by an automated pytest suite.</p>
+      <p class="project-desc">MCP server that lets AI assistants look up TMU course sections, check open seats, and build conflict-free schedules. Built with AI coding tools and tested with pytest.</p>
       <div class="project-tags">
         <span class="tag">Python</span><span class="tag">MCP</span><span class="tag">pytest</span>
       </div>
     </div>
-    <a href="https://github.com/Rayne0010/chromebook-cart-security" target="_blank" rel="noopener noreferrer" class="project-card reveal d2">
+    <div class="project-card no-link reveal d2">
+      <div class="project-glow"></div>
+      <div class="project-lang">Python &mdash; CPS109</div>
+      <div class="project-title">Tooth Growth Analysis</div>
+      <p class="project-desc">Permutation test on 60 guinea pigs, comparing how orange juice and pure vitamin C affect tooth growth. Orange juice led to more growth at 0.5 and 1 mg doses, with no evidence of a difference at 2 mg.</p>
+      <div class="project-tags">
+        <span class="tag">Python</span><span class="tag">Statistics</span><span class="tag">CSV</span>
+      </div>
+    </div>
+    <a href="https://github.com/Rayne0010/chromebook-cart-security" target="_blank" rel="noopener noreferrer" class="project-card reveal d3">
       <div class="project-glow"></div>
       <div class="project-lang">C++ &mdash; TEJ4M</div>
       <div class="project-title">ChromeLock: Chromebook Cart Security</div>
-      <p class="project-desc">Arduino-based lockable cart that tracks school Chromebook sign-outs and returns. RFID room entry, keypad input, barcode scanning, fingerprint admin access, LCD feedback, and a servo lock, with records that survive a power loss. Team project with Ethan A. and Lennon F.</p>
+      <p class="project-desc">Locking cart that tracks student Chromebook sign-outs and returns. Has RFID room entry, keypad sign-out, a missed-scan alarm, and fingerprint admin access. I wrote the Arduino code; built with Ethan A. and Lennon F.</p>
       <div class="project-tags">
         <span class="tag">Arduino</span><span class="tag">RFID</span><span class="tag">FSM</span><span class="tag">C++</span>
       </div>
     </a>
-    <a href="https://github.com/Rayne0010/tri-mode-env-monitor" target="_blank" rel="noopener noreferrer" class="project-card reveal d3">
+    <a href="https://github.com/Rayne0010/tri-mode-env-monitor" target="_blank" rel="noopener noreferrer" class="project-card reveal d4">
       <div class="project-glow"></div>
       <div class="project-lang">C++ &mdash; TEJ4M</div>
       <div class="project-title">Tri-Mode Env. Monitor</div>
-      <p class="project-desc">Three independent sensor modes on one Arduino, switchable via a debounced button: ultrasonic distance alarm, photoresistor light monitor, and fingerprint-gated tilt servo. Uses non-blocking millis() timing.</p>
+      <p class="project-desc">Arduino monitor with three button-switched modes: an ultrasonic distance alarm, a light sensor with LED status, and a servo that needs a fingerprint scan and stops when tilted.</p>
       <div class="project-tags">
         <span class="tag">Arduino</span><span class="tag">Fingerprint</span><span class="tag">Servo</span><span class="tag">C++</span>
       </div>
     </a>
-    <a href="https://github.com/Rayne0010/mars-rover-sim" target="_blank" rel="noopener noreferrer" class="project-card reveal d4">
+    <a href="https://github.com/Rayne0010/mars-rover-sim" target="_blank" rel="noopener noreferrer" class="project-card reveal d1">
       <div class="project-glow"></div>
       <div class="project-lang">C++ &mdash; TEJ3M</div>
       <div class="project-title">Mars Rover Simulator</div>
-      <p class="project-desc">Dual-Arduino Mars rover simulation. One board handles core rover logic (soil moisture, camera pan, light intensity, data transmission), the second drives a dedicated LCD display. Hardware-debounced power toggle and RGB status LED.</p>
+      <p class="project-desc">Rover simulation on two Arduinos. Tracks light and soil moisture, simulates camera panning and data transmission, and shows moisture on an LCD with a low-level warning.</p>
       <div class="project-tags">
         <span class="tag">Arduino</span><span class="tag">Dual-Board</span><span class="tag">Sensors</span><span class="tag">C++</span>
       </div>
     </a>
-    <div class="project-card no-link reveal d1">
+    <div class="project-card no-link reveal d2">
       <div class="project-glow"></div>
       <div class="project-lang">Java &mdash; ICS4U</div>
       <div class="project-title">Camp Management System</div>
-      <p class="project-desc">Object-oriented camp management program in Java, built as the Grade 12 computer science final project.</p>
+      <p class="project-desc">Registers campers, assigns cabins with waitlists, and only lets certified counsellors lead activities. Grade 12 final project, built with a partner.</p>
       <div class="project-tags">
         <span class="tag">Java</span><span class="tag">OOP</span>
       </div>
     </div>
-    <a href="https://github.com/Rayne0010/DollaSense" target="_blank" rel="noopener noreferrer" class="project-card reveal d2">
+    <a href="https://github.com/Rayne0010/DollaSense" target="_blank" rel="noopener noreferrer" class="project-card reveal d3">
       <div class="project-glow"></div>
       <div class="project-lang">Java &mdash; ICS3U</div>
       <div class="project-title">DollaSense</div>
-      <p class="project-desc">Java console budget tracker supporting four user profiles (solo adult, family, unemployed, working teen). Tracks spending, compares against previous sessions, displays a JFreeChart pie chart, and exports a PNG + text report to Downloads.</p>
+      <p class="project-desc">Console budget tracker for four user types. Compares spending to past sessions, checks savings goals, and exports a pie chart and text report.</p>
       <div class="project-tags">
         <span class="tag">Java</span><span class="tag">JFreeChart</span><span class="tag">Finance</span>
       </div>
     </a>
-    <a href="https://github.com/Rayne0010/hangman" target="_blank" rel="noopener noreferrer" class="project-card reveal d3">
+    <a href="https://github.com/Rayne0010/hangman" target="_blank" rel="noopener noreferrer" class="project-card reveal d4">
       <div class="project-glow"></div>
       <div class="project-lang">Java &mdash; ICS3U</div>
       <div class="project-title">Hangman</div>
-      <p class="project-desc">Command-line Hangman in Java with random word selection, input validation, repeat-guess detection, and a 6-attempt limit. Clean console interface with live wrong-guess tracking.</p>
+      <p class="project-desc">Command-line Hangman with random words, six attempts, and checks for invalid or repeated guesses.</p>
       <div class="project-tags">
         <span class="tag">Java</span><span class="tag">CLI</span><span class="tag">Game</span>
       </div>
     </a>
-    <div class="project-card no-link reveal d4">
+    <div class="project-card no-link reveal d1">
       <div class="project-glow"></div>
       <div class="project-lang">HTML / CSS / JS &mdash; Personal</div>
       <div class="project-title">This Portfolio</div>
-      <p class="project-desc">Single-file portfolio site built from scratch. Features a canvas-drawn animated signature, custom dual-ring cursor, scroll-reveal animations, IntersectionObserver skill triggers, email obfuscation, and a fully responsive mobile layout.</p>
+      <p class="project-desc">Single-file site with a self-drawing canvas signature, custom cursor, scroll animations, and a mobile layout. Built with AI coding tools.</p>
       <div class="project-tags">
         <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Canvas</span>
       </div>
@@ -520,25 +529,25 @@
       <div class="exp-period">Sept 2024 &rarr; Jan 2025</div>
       <div class="exp-title">Electronic Service Technician (Co-op)</div>
       <div class="exp-org">Publicis Toronto &mdash; Toronto, ON</div>
-      <p class="exp-desc">Technical support, hardware and software installations, server maintenance, system imaging, network support, and end-user training. Collaborated bilingually in English and French in a fast-paced professional environment.</p>
+      <p class="exp-desc">Set up and imaged computers, resolved hardware, software, and network issues, helped maintain servers, organized inventory, and trained staff in English and French.</p>
     </div>
     <div class="exp-item reveal d2">
       <div class="exp-period">Summers 2023 &rarr; 2026</div>
       <div class="exp-title">Wading Pool Attendant</div>
       <div class="exp-org">City of Toronto &mdash; Toronto, ON</div>
-      <p class="exp-desc">Monitored pool safety, administered first aid and CPR when required, maintained a clean environment, and delivered excellent customer service. Coordinated daily activities with coworkers to keep operations running smoothly.</p>
+      <p class="exp-desc">Supervised swimmers, enforced safety rules, gave first aid when needed, and handled pool checks and cleaning.</p>
     </div>
     <div class="exp-item reveal d3">
       <div class="exp-period">2022</div>
       <div class="exp-title">Volunteer</div>
       <div class="exp-org">APS Daycare &mdash; Toronto, ON</div>
-      <p class="exp-desc">Supervised children in a safe environment, assisted with daily tasks, and developed bilingual communication skills through direct interaction with children and staff.</p>
+      <p class="exp-desc">Supervised children, helped with daily routines, and cleaned up, in English and French.</p>
     </div>
     <div class="exp-item reveal d4">
       <div class="exp-period">Ongoing</div>
       <div class="exp-title">Certified Babysitter</div>
       <div class="exp-org">Independent &mdash; Toronto, ON</div>
-      <p class="exp-desc">Certified caregiver providing safety supervision and educational activities. Holds Baby-Sitter Course and Home Alone Safety certifications from Swansea Town Hall.</p>
+      <p class="exp-desc">Supervise children and run activities. Completed the Baby-Sitter and Home Alone Safety courses at Swansea Town Hall.</p>
     </div>
   </div>
 </section>
@@ -692,6 +701,15 @@
       if (e.target === mmenu) closeMenu();
     });
   }
+
+  /* ── Header fade: hidden at the top so it never covers the hero, eases in on scroll ── */
+  (function() {
+    var nav = document.querySelector('nav');
+    function setFade() { nav.style.setProperty('--nav-fade', Math.min(1, Math.max(0, window.scrollY / 120)).toFixed(3)); }
+    window.addEventListener('scroll', setFade, { passive: true });
+    window.addEventListener('pageshow', setFade);
+    setFade();
+  })();
 
   /* ── 6. Animated JD Signature (Canvas) ──────────────────────────────── */
   (function() {
